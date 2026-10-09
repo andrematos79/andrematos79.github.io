@@ -544,6 +544,24 @@
       color: #70d7ff;
     }
 
+    .project-irfc {
+      background: linear-gradient(135deg, #12324b, #07111f);
+      padding: 12px;
+    }
+
+    .project-irfc::after {
+      pointer-events: none;
+    }
+
+    .project-irfc img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      position: relative;
+      z-index: 1;
+      border-radius: 7px;
+    }
+
     .project-content {
       padding: 26px;
     }
@@ -917,12 +935,12 @@
         </div>
 
         <div class="stat">
-          <div class="stat-value">4</div>
+          <div class="stat-value">5</div>
           <div class="stat-label">Featured technology platforms</div>
         </div>
 
         <div class="stat">
-          <div class="stat-value">4</div>
+          <div class="stat-value">5</div>
           <div class="stat-label">INPI-registered software systems</div>
         </div>
 
@@ -1329,6 +1347,45 @@
               </div>
             </div>
           </article>
+          <article class="project-card">
+            <div class="project-visual project-irfc">
+              <img
+                src="https://raw.githubusercontent.com/andrematos79/IR-Factory-Configurator/main/images/main_interface.png"
+                alt="IR Factory Configurator engineering interface"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="project-content">
+              <div class="project-type">Industrial Test Automation • Embedded Systems</div>
+              <h3>IR Factory Configurator</h3>
+
+              <p>
+                ESP32-based platform for configurable infrared production-test
+                sequences, multi-client IR libraries and IR Learning, with USB/Serial
+                and Wi-Fi communication. Public technical showcase of an
+                INPI-registered engineering solution (BR512026008468-7).
+              </p>
+
+              <div class="project-tags">
+                <span class="tag">ESP32</span>
+                <span class="tag">Python</span>
+                <span class="tag">C++</span>
+                <span class="tag">IR Learning</span>
+                <span class="tag">INPI Registered</span>
+              </div>
+
+              <div class="project-links">
+                <a class="project-link"
+                   href="https://github.com/andrematos79/IR-Factory-Configurator"
+                   target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a class="project-link"
+                   href="https://doi.org/10.5281/zenodo.23270719"
+                   target="_blank" rel="noopener noreferrer">Zenodo DOI ↗</a>
+              </div>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
