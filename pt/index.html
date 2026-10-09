@@ -548,6 +548,24 @@
       color: #70d7ff;
     }
 
+    .project-irfc {
+      background: linear-gradient(135deg, #12324b, #07111f);
+      padding: 12px;
+    }
+
+    .project-irfc::after {
+      pointer-events: none;
+    }
+
+    .project-irfc img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      position: relative;
+      z-index: 1;
+      border-radius: 7px;
+    }
+
     .project-content {
       padding: 26px;
     }
@@ -919,12 +937,12 @@
         </div>
 
         <div class="stat">
-          <div class="stat-value">4</div>
+          <div class="stat-value">5</div>
           <div class="stat-label">Plataformas tecnológicas em destaque</div>
         </div>
 
         <div class="stat">
-          <div class="stat-value">4</div>
+          <div class="stat-value">5</div>
           <div class="stat-label">Sistemas de software registrados no INPI</div>
         </div>
 
@@ -1334,6 +1352,46 @@
               </div>
             </div>
           </article>
+          <article class="project-card">
+            <div class="project-visual project-irfc">
+              <img
+                src="https://raw.githubusercontent.com/andrematos79/IR-Factory-Configurator/main/images/main_interface.png"
+                alt="Interface de engenharia do IR Factory Configurator"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="project-content">
+              <div class="project-type">Automação de Testes Industriais • Sistemas Embarcados</div>
+              <h3>IR Factory Configurator</h3>
+
+              <p>
+                Plataforma baseada em ESP32 para configurar sequências de testes
+                infravermelhos na produção, gerenciar bibliotecas IR de múltiplos
+                clientes e aprender comandos por IR Learning, com comunicação
+                USB/Serial e Wi-Fi. Apresentação técnica pública de uma solução
+                registrada no INPI (BR512026008468-7).
+              </p>
+
+              <div class="project-tags">
+                <span class="tag">ESP32</span>
+                <span class="tag">Python</span>
+                <span class="tag">C++</span>
+                <span class="tag">IR Learning</span>
+                <span class="tag">Registrado no INPI</span>
+              </div>
+
+              <div class="project-links">
+                <a class="project-link"
+                   href="https://github.com/andrematos79/IR-Factory-Configurator"
+                   target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a class="project-link"
+                   href="https://doi.org/10.5281/zenodo.23270719"
+                   target="_blank" rel="noopener noreferrer">DOI Zenodo ↗</a>
+              </div>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
